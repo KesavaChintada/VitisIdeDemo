@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="Hello" location="E:/VitisWorkspace/PynqZ1Demo/Hello" platform="E:/VitisWorkspace/PynqZ1Demo/PynqZ1_2General/export/PynqZ1_2General/PynqZ1_2General.xpfm" platformUID="xilinx:pynq-z2::0.0(custom)" systemProject="Hello_system" sysConfig="PynqZ1_2General" runtime="cpp" cpu="freertos10_xilinx_ps7_cortexa9_0" cpuInstance="ps7_cortexa9_0" os="freertos10_xilinx" mssSignature="9f7f8f9277a2064344a1eb6502a81b39">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.483703534">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1707464386" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="freertos_hello_world" hasBspSettings="true"/>
+</sdkproject:SdkProject>
